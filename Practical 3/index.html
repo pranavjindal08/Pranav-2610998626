@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form and Product Listing</title>
+
+    <!-- Meta Tags for SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact form and product listing webpage">
+    <meta name="keywords" content="products, contact form, shopping">
+    <meta name="author" content="Pranav">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://picsum.photos/32/32">
+</head>
+
+<body>
+
+    <h1>Contact Us</h1>
+
+    <!-- Contact Form -->
+    <form>
+
+        <label>Name:</label>
+        <input type="text" name="name" placeholder="Enter your name">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="Reading"> Reading
+        <input type="checkbox" name="hobby" value="Music"> Music
+        <input type="checkbox" name="hobby" value="Sports"> Sports
+        <br><br>
+
+        <label>Country:</label>
+        <select name="country">
+            <option>India</option>
+            <option>USA</option>
+            <option>Canada</option>
+            <option>Australia</option>
+        </select>
+        <br><br>
+
+        <label>Message:</label><br>
+        <textarea rows="5" cols="30"
+        placeholder="Enter your message"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <hr>
+
+    <!-- Product Listing -->
+    <h1>Product Listing</h1>
+
+    <table border="1" cellspacing="5"
+           cellpadding="10" align="center">
+
+        <tr>
+            <th>Product ID</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Quantity</th>
+        </tr>
+
+        <tr>
+            <td>1011</td>
+            <td>Laptop</td>
+            <td>80000</td>
+            <td>10</td>
+        </tr>
+
+        <tr>
+            <td>1012</td>
+            <td>Mobile</td>
+            <td>25000</td>
+            <td>15</td>
+        </tr>
+
+        <tr>
+            <td>1013</td>
+            <td>Headphones</td>
+            <td>3000</td>
+            <td>20</td>
+        </tr>
+
+        <tr>
+            <td>1014</td>
+            <td>Keyboard</td>
+            <td>1500</td>
+            <td>12</td>
+        </tr>
+
+    </table>
+
+    <footer>
+        <p>© 2026 My Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

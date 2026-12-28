@@ -1,0 +1,58 @@
+
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(176, 228, 246);
+    margin: 20px;
+}
+
+/* Element Selector */
+h2 {
+    color: rgb(71, 179, 252);
+}
+
+/* Class Selector */
+.subtitle {
+    text-align: center;
+    color: rgb(129, 190, 129);
+    font-size: 18px;
+}
+
+/* ID Selector */
+#about {
+    border: 2px solid black;
+    margin: 15px;
+}
+
+/* Class Selector */
+.content {
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Element Selector */
+nav {
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(87, 168, 233);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Element Selector */
+img {
+    border-radius: 10px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: rgb(103, 201, 226);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+  

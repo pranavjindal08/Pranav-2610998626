@@ -1,0 +1,89 @@
+
+/* Basic Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(84, 152, 235);
+    margin: 20px;
+}
+
+/* Header */
+header {
+    background-color: rgb(143, 143, 239);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Box Styling */
+.box {
+    background-color: white;
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+
+/* Text Formatting */
+.text {
+    color: rgb(115, 228, 243);
+    font-size: 18px;
+    font-weight: bold;
+    text-align: justify;
+    text-decoration: underline;
+}
+
+/* Background and Border */
+.background {
+    background-color: lightyellow;
+    border: 3px solid orange;
+    padding: 15px;
+    margin: 10px;
+}
+
+/* CSS Box Model */
+.boxmodel {
+    width: 200px;
+    background-color: lightblue;
+    border: 5px solid rgb(103, 199, 251);
+    padding: 20px;
+    margin: 30px;
+    text-align: center;
+}
+
+/* CSS Units */
+
+/* Pixels */
+.px {
+    width: 200px;
+    background-color: lightcoral;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* em Unit */
+.em {
+    font-size: 2em;
+    background-color: lightgreen;
+    padding: 10px;
+}
+
+/* rem Unit */
+.rem {
+    font-size: 2rem;
+    background-color: lightpink;
+    padding: 10px;
+}
+
+/* Percentage */
+.percent {
+    width: 80%;
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(135, 135, 242);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
